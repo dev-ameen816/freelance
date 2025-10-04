@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script> -->
+</head>
+<body>
+    <nav>
+        <div class="header-container">
+            <div class="divnav1">
+            <img class="logoImage" src="../Images/freelancer-logo-light.svg" alt="">
+            <div class="firstimage">
+                <svg  xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="m472-312 56-56-128-128v-184h-80v216l152 152Zm248 172v-88q74-35 117-103t43-149q0-81-43-149T720-732v-88q109 38 174.5 131.5T960-480q0 115-65.5 208.5T720-140Zm-360 20q-75 0-140.5-28.5t-114-77q-48.5-48.5-77-114T0-480q0-75 28.5-140.5t77-114q48.5-48.5 114-77T360-840q75 0 140.5 28.5t114 77q48.5 48.5 77 114T720-480q0 75-28.5 140.5t-77 114q-48.5 48.5-114 77T360-120Zm0-80q117 0 198.5-81.5T640-480q0-117-81.5-198.5T360-760q-117 0-198.5 81.5T80-480q0 117 81.5 198.5T360-200Zm0-280Z"/></svg>
+                <p>browse</p>
+            </div>
+            <div class="firstimage">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M480-340q33 0 56.5-23.5T560-420q0-33-23.5-56.5T480-500q-33 0-56.5 23.5T400-420q0 33 23.5 56.5T480-340ZM160-120q-33 0-56.5-23.5T80-200v-440q0-33 23.5-56.5T160-720h160v-80q0-33 23.5-56.5T400-880h160q33 0 56.5 23.5T640-800v80h160q33 0 56.5 23.5T880-640v440q0 33-23.5 56.5T800-120H160Zm0-80h640v-440H160v440Zm240-520h160v-80H400v80ZM160-200v-440 440Z"/></svg>
+                <p>manage</p>
+            </div>
+            <div class="firstimage">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M40-160v-112q0-34 17.5-62.5T104-378q62-31 126-46.5T360-440q66 0 130 15.5T616-378q29 15 46.5 43.5T680-272v112H40Zm720 0v-120q0-44-24.5-84.5T666-434q51 6 96 20.5t84 35.5q36 20 55 44.5t19 53.5v120H760ZM360-480q-66 0-113-47t-47-113q0-66 47-113t113-47q66 0 113 47t47 113q0 66-47 113t-113 47Zm400-160q0 66-47 113t-113 47q-11 0-28-2.5t-28-5.5q27-32 41.5-71t14.5-81q0-42-14.5-81T544-792q14-5 28-6.5t28-1.5q66 0 113 47t47 113ZM120-240h480v-32q0-11-5.5-20T580-306q-54-27-109-40.5T360-360q-56 0-111 13.5T140-306q-9 5-14.5 14t-5.5 20v32Zm240-320q33 0 56.5-23.5T440-640q0-33-23.5-56.5T360-720q-33 0-56.5 23.5T280-640q0 33 23.5 56.5T360-560Zm0 320Zm0-400Z"/></svg>
+                <p>group</p>
+            </div>
+        </div>
+        <div class="divnav2">
+            <div class="rightNavContainer">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M160-200v-80h80v-280q0-83 50-147.5T420-792v-28q0-25 17.5-42.5T480-880q25 0 42.5 17.5T540-820v28q80 20 130 84.5T720-560v280h80v80H160Zm320-300Zm0 420q-33 0-56.5-23.5T400-160h160q0 33-23.5 56.5T480-80ZM320-280h320v-280q0-66-47-113t-113-47q-66 0-113 47t-47 113v280Z"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h240l80 80h320q33 0 56.5 23.5T880-640H447l-80-80H160v480l96-320h684L837-217q-8 26-29.5 41.5T760-160H160Zm84-80h516l72-240H316l-72 240Zm0 0 72-240-72 240Zm-84-400v-80 80Z"/></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M80-80v-720q0-33 23.5-56.5T160-880h640q33 0 56.5 23.5T880-800v480q0 33-23.5 56.5T800-240H240L80-80Zm126-240h594v-480H160v525l46-45Zm-46 0v-480 480Z"/></svg>
+                <button class="button1">post a project</button>
+                
+            </div>
+
+            <div>
+                <div class="profileimg">
+                    <img src="../Images/profile.webp" alt="">
+                    <div>
+                        <p>@adiamoh</p>
+                        <p>$0.00 USD</p>
+                    </div>
+                </div>
+               
+            </div>
+
+            
+
+            
+        </div>
+        </div>
+    </nav>
+    <main>
+        <div class="nav2">
+          <div class="secondnav">
+                <a href="">dashboard</a>
+                <a href="">list</a>
+                <a href="">tacklist</a>
+                <a href="">my project</a>
+                <a href="">services</a>
+                <a href="">inbox</a>
+                <a href="">feedback</a>
+                <a href="">free credit</a>
+                <a href="">project update</a>
+                <a href="">bookmarks</a>
+            </div>  
+        </div>
+            
+        <div class="mainbody">
+            <div class="leftmain">
+                <div class="leftmain1">
+                    <div class="leftmain1a">
+                        <img src="../Images/birdleft.webp" alt="">
+                        <p>You are almost ready to start earning money as a freelancer, simply complete the following steps: <br>19 days ago
+                        </p>
+                    </div>
+                    <div class="leftmain1b">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h404q-4 20-4 40t4 40H160l320 200 146-91q14 13 30.5 22.5T691-572L480-440 160-640v400h640v-324q23-5 43-14t37-22v360q0 33-23.5 56.5T800-160H160Zm0-560v480-480Zm600 80q-50 0-85-35t-35-85q0-50 35-85t85-35q50 0 85 35t35 85q0 50-35 85t-85 35Z"/></svg>
+                        <div>
+                            <h4>Email Address</h4>
+                            <p>Verify your email address to make your profile more <br>secure</p>
+                        </div>
+                        <button>verify</button>
+                    </div>
+                    <div class="leftmain1c">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M480-480q-66 0-113-47t-47-113q0-66 47-113t113-47q66 0 113 47t47 113q0 66-47 113t-113 47ZM160-160v-112q0-34 17.5-62.5T224-378q62-31 126-46.5T480-440q66 0 130 15.5T736-378q29 15 46.5 43.5T800-272v112H160Zm80-80h480v-32q0-11-5.5-20T700-306q-54-27-109-40.5T480-360q-56 0-111 13.5T260-306q-9 5-14.5 14t-5.5 20v32Zm240-320q33 0 56.5-23.5T560-640q0-33-23.5-56.5T480-720q-33 0-56.5 23.5T400-640q0 33 23.5 56.5T480-560Zm0-80Zm0 400Z"/></svg>
+                        <div>
+                            <h4>Update your profile</h4>
+                            <p>A complete profile increases your chance of getting <br>hired</p>
+                        </div>
+                        <button>profile page</button>
+                    </div>
+                    <div class="leftmain1d">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M40-120v-80h880v80H40Zm120-120q-33 0-56.5-23.5T80-320v-440q0-33 23.5-56.5T160-840h640q33 0 56.5 23.5T880-760v440q0 33-23.5 56.5T800-240H160Zm0-80h640v-440H160v440Zm0 0v-440 440Z"/></svg>
+                        <div>
+                            <h4>Place your first bid</h4>
+                            <p>Browse through projects and place your first bid</p>
+                        </div>
+                        <button>browse project</button>
+                    </div>
+                </div>
+                <div class="leftmain2">
+                    <div class="leftmain2a">
+                        <img class="leftmain2aimg" src="../Images/leftmain2a1mg.webp" alt="">
+                        <div>
+                            <h3>General Announcements</h3>
+                            <div class="leftmain2a1">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="15px" viewBox="0 -960 960 960" width="15px" fill="#1f1f1f"><path d="M500-482q29-32 44.5-73t15.5-85q0-44-15.5-85T500-798q60 8 100 53t40 105q0 60-40 105t-100 53Zm220 322v-120q0-36-16-68.5T662-406q51 18 94.5 46.5T800-280v120h-80Zm80-280v-80h-80v-80h80v-80h80v80h80v80h-80v80h-80Zm-480-40q-66 0-113-47t-47-113q0-66 47-113t113-47q66 0 113 47t47 113q0 66-47 113t-113 47ZM0-160v-112q0-34 17.5-62.5T64-378q62-31 126-46.5T320-440q66 0 130 15.5T576-378q29 15 46.5 43.5T640-272v112H0Zm320-400q33 0 56.5-23.5T400-640q0-33-23.5-56.5T320-720q-33 0-56.5 23.5T240-640q0 33 23.5 56.5T320-560ZM80-240h480v-32q0-11-5.5-20T540-306q-54-27-109-40.5T320-360q-56 0-111 13.5T100-306q-9 5-14.5 14T80-272v32Zm240-400Zm0 400Z"/></svg>
+                                <p>Freelancer O.</p>
+                                <a href="#">@freelancer</a>
+                                <img src="../Images/verified-v2.svg" alt="">
+                                <img src="../Images/small-freelancer.svg" alt="">
+                                <a href="#">. Updated 2 months ago</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="leftmain2b">
+                        <p>🏆 Another Gold for Freelancer! 🏆</p>
+                       <br>
+                       <p>We’ve just picked up another international accolade: a Gold Stevie® from the International Business <br>Awards®
+                       </p>
+                       <br>
+                       <p>The award for Best Business Technology Pivot recognises the novel and successful ways Freelancer has <br> used AI to greatly empower freelancers and clients around the world, as well as the globe-spanning projects <br> involving NASA and other governmental agencies.</p>
+                       <br>
+                       <p>🗣️ Here’s what the judging panel said:</p>
+                       <p>“(Freelancer showed) Global coordination, AI orchestration, and strong results.”</p>
+                       <br>
+                       <p>“Freelancer's AI pivot shows visionary leadership, technical excellence, and scalable impact.”</p>
+                       <br>
+                       <p>“The Moonshot Innovation Program, billion-dollar infrastructure, and AI-powered global coordination reflect cutting-edge transformation.“</p>
+                       <br>
+                       <p>Three Freelancer projects, particularly illustrative of the company’s innovation, were presented to the judging panel:</p>
+                       <br>
+                       <p>🧑‍💻 Intelligent Talent Orchestration: The platform developed sophisticated AI algorithms that don't just match</p>
+                       <p>skills to projects but orchestrate entire innovation ecosystems. This system successfully coordinated a 52+ language AI training project, managing quality control across dozens of cultures and technical specialisations simultaneously, something previously impossible at scale.</p>
+                       <br>
+                       <p>🚀 The Moonshot Innovation Platform: Launching in 2025, this system transforms how ‘impossible’ problems <br> are approached. Using methodologies proven with NASA and US Government challenges, the platform coordinates multiple interdisciplinary teams, manages complex IP frameworks, and orchestrates multi-phase research initiatives.</p>
+                       <br>
+                       <p>🔐 Enterprise-Scale Security and Processing: The platform's infrastructure evolved to handle nearly AU$1 <br> billion in transactions while maintaining enterprise-grade security. Freelancer subsidiary, Escrow.com ’s ability to process single $50 million transactions demonstrates the robust financial and security technology</p>
+                       <p>underlying the innovation platform.</p>
+                       <br>
+                       <p>“It’s a humbling delight to receive such a prestigious award,” Freelancer Chief Executive Matt Barrie said.</p>
+                       <br>
+                       <p>“It’s recognition of the incredible talent in this company and a reward for our ambition. Freelancer is always looking for new ways to empower our users and use the might of the tens of millions of people on the platform in projects like the Moonshot initiative.”</p>
+                       <br>
+                       <p>“We won’t rest on our laurels. We will continue to execute world-firsts and have a few projects we’ll soon announce that we’re particularly excited about.”</p>
+                       <br>
+                       <p>The International Business Awards are the world’s premier business awards program.</p>
+                       <br>
+                       <p>The 26th Gold Stevie Award win cements Freelancer’s position as a market leader — and the best place for you to #MakeItReal!</p>
+                    </div>
+                    <div class="leftmain2c">
+                        <img width="750px" src="../Images/leftmain2c.png" alt="">
+                    </div>
+                    <div class="leftmain2d">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M720-120H280v-520l280-280 50 50q7 7 11.5 19t4.5 23v14l-44 174h258q32 0 56 24t24 56v80q0 7-2 15t-4 15L794-168q-9 20-30 34t-44 14Zm-360-80h360l120-280v-80H480l54-220-174 174v406Zm0-406v406-406Zm-80-34v80H160v360h120v80H80v-520h200Z"/></svg>
+                        <p>2k</p>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M240-840h440v520L400-40l-50-50q-7-7-11.5-19t-4.5-23v-14l44-174H120q-32 0-56-24t-24-56v-80q0-7 2-15t4-15l120-282q9-20 30-34t44-14Zm360 80H240L120-480v80h360l-54 220 174-174v-406Zm0 406v-406 406Zm80 34v-80h120v-360H680v-80h200v520H680Z"/></svg>
+                    </div>
+                    <hr>
+                    <div class="leftmain2e">
+                        <img class="leftmain2eimg" src="../Images/leftmain2e.webp" alt="">
+                        <div>
+                            <div class="leftmain2a1">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="15px" viewBox="0 -960 960 960" width="15px" fill="#1f1f1f"><path d="M500-482q29-32 44.5-73t15.5-85q0-44-15.5-85T500-798q60 8 100 53t40 105q0 60-40 105t-100 53Zm220 322v-120q0-36-16-68.5T662-406q51 18 94.5 46.5T800-280v120h-80Zm80-280v-80h-80v-80h80v-80h80v80h80v80h-80v80h-80Zm-480-40q-66 0-113-47t-47-113q0-66 47-113t113-47q66 0 113 47t47 113q0 66-47 113t-113 47ZM0-160v-112q0-34 17.5-62.5T64-378q62-31 126-46.5T320-440q66 0 130 15.5T576-378q29 15 46.5 43.5T640-272v112H0Zm320-400q33 0 56.5-23.5T400-640q0-33-23.5-56.5T320-720q-33 0-56.5 23.5T240-640q0 33 23.5 56.5T320-560ZM80-240h480v-32q0-11-5.5-20T540-306q-54-27-109-40.5T320-360q-56 0-111 13.5T100-306q-9 5-14.5 14T80-272v32Zm240-400Zm0 400Z"/></svg>
+                                <p>Matt B.</p>
+                                <a href="#">@quartermaster</a>
+                                <img src="../Images/verified-v2.svg" alt="">
+                                <img src="../Images/small-freelancer.svg" alt="">
+                                <a href="#">. 2mo</a>
+                            </div>
+                            <p>Couldn't have happened without all of YOU!</p>
+                        </div>
+
+                    </div>
+                    <div class="leftmain2d">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M720-120H280v-520l280-280 50 50q7 7 11.5 19t4.5 23v14l-44 174h258q32 0 56 24t24 56v80q0 7-2 15t-4 15L794-168q-9 20-30 34t-44 14Zm-360-80h360l120-280v-80H480l54-220-174 174v406Zm0-406v406-406Zm-80-34v80H160v360h120v80H80v-520h200Z"/></svg>
+                        <p>2k</p>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M240-840h440v520L400-40l-50-50q-7-7-11.5-19t-4.5-23v-14l44-174H120q-32 0-56-24t-24-56v-80q0-7 2-15t4-15l120-282q9-20 30-34t44-14Zm360 80H240L120-480v80h360l-54 220 174-174v-406Zm0 406v-406 406Zm80 34v-80h120v-360H680v-80h200v520H680Z"/></svg>
+                    </div>
+                </div>
+                <div class="leftmain3">
+                    <div class="leftmain3a">
+                        <img class="leftmain3aimg" src="../Images/leftmain3a.webp" alt="">
+                        <div class="leftmain3a1">
+                            <h4>General Announcements</h4>
+                            <div class="leftmain3a2">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="15px" viewBox="0 -960 960 960" width="15px" fill="#1f1f1f"><path d="M500-482q29-32 44.5-73t15.5-85q0-44-15.5-85T500-798q60 8 100 53t40 105q0 60-40 105t-100 53Zm220 322v-120q0-36-16-68.5T662-406q51 18 94.5 46.5T800-280v120h-80Zm80-280v-80h-80v-80h80v-80h80v80h80v80h-80v80h-80Zm-480-40q-66 0-113-47t-47-113q0-66 47-113t113-47q66 0 113 47t47 113q0 66-47 113t-113 47ZM0-160v-112q0-34 17.5-62.5T64-378q62-31 126-46.5T320-440q66 0 130 15.5T576-378q29 15 46.5 43.5T640-272v112H0Zm320-400q33 0 56.5-23.5T400-640q0-33-23.5-56.5T320-720q-33 0-56.5 23.5T240-640q0 33 23.5 56.5T320-560ZM80-240h480v-32q0-11-5.5-20T540-306q-54-27-109-40.5T320-360q-56 0-111 13.5T100-306q-9 5-14.5 14T80-272v32Zm240-400Zm0 400Z"/></svg>
+                                <p> Product Knowledge T.</p>
+                                <a href="#">@ProductKnowledge</a>
+                                <img height="15px" width="15px" src="../Images/verified-v2.svg" alt="">
+                                <img height="15px" width="15px" src="../Images/small-freelancer.svg" alt="">
+                                <a href="#">. Updated 2 months ago</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="leftmain3b">
+                        <p>📞 New Call Screen UI Is Here!</p>
+                        <br>
+                        <p>We’ve given the Call Screen a fresh, modern look to make your communication experience smoother and more intuitive.</p>
+                        <br>
+                        <p>whats new... <span>more</span></p>
+                    </div>
+                    <div class="leftmain3c">
+                        <img width="750px" src="../Images/1.png" alt="">
+                    </div>
+                    <div class="leftmain3d">
+                        <img src="../Images/2.png" alt="">
+                        <img src="../Images/3.png" alt="">
+                        <img src="../Images/4.png" alt="">
+                    </div>
+                    <hr>
+                    <div class="leftmain3e">
+                        <img class="leftmain3eimg" src="../Images/leftmain2e.webp" alt="">
+                        <div>
+                            <div class="leftmain2a1">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="15px" viewBox="0 -960 960 960" width="15px" fill="#1f1f1f"><path d="M500-482q29-32 44.5-73t15.5-85q0-44-15.5-85T500-798q60 8 100 53t40 105q0 60-40 105t-100 53Zm220 322v-120q0-36-16-68.5T662-406q51 18 94.5 46.5T800-280v120h-80Zm80-280v-80h-80v-80h80v-80h80v80h80v80h-80v80h-80Zm-480-40q-66 0-113-47t-47-113q0-66 47-113t113-47q66 0 113 47t47 113q0 66-47 113t-113 47ZM0-160v-112q0-34 17.5-62.5T64-378q62-31 126-46.5T320-440q66 0 130 15.5T576-378q29 15 46.5 43.5T640-272v112H0Zm320-400q33 0 56.5-23.5T400-640q0-33-23.5-56.5T320-720q-33 0-56.5 23.5T240-640q0 33 23.5 56.5T320-560ZM80-240h480v-32q0-11-5.5-20T540-306q-54-27-109-40.5T320-360q-56 0-111 13.5T100-306q-9 5-14.5 14T80-272v32Zm240-400Zm0 400Z"/></svg>
+                                <p>Matt B.</p>
+                                <a href="#">@quartermaster</a>
+                                <img src="../Images/verified-v2.svg" alt="">
+                                <img src="../Images/small-freelancer.svg" alt="">
+                                <a href="#">. 2mo</a>
+                            </div>
+                            <p>We've also dramatically improved audio & video calling with a zoom backend- try it out!!</p>
+                        </div>
+                    </div>
+                    <div class="leftmain3f">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M720-120H280v-520l280-280 50 50q7 7 11.5 19t4.5 23v14l-44 174h258q32 0 56 24t24 56v80q0 7-2 15t-4 15L794-168q-9 20-30 34t-44 14Zm-360-80h360l120-280v-80H480l54-220-174 174v406Zm0-406v406-406Zm-80-34v80H160v360h120v80H80v-520h200Z"/></svg>
+                        <p>1k</p>
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M240-840h440v520L400-40l-50-50q-7-7-11.5-19t-4.5-23v-14l44-174H120q-32 0-56-24t-24-56v-80q0-7 2-15t4-15l120-282q9-20 30-34t44-14Zm360 80H240L120-480v80h360l-54 220 174-174v-406Zm0 406v-406 406Zm80 34v-80h120v-360H680v-80h200v520H680Z"/></svg>
+                    </div>
+                </div>
+            </div>
+            <div class="rightmain">
+
+            </div>
+        </div>
+    </main>
+</body>
+</html>

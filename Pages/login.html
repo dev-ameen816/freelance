@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>login</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 700px;
+
+        }
+        .bird{
+            width: 500px;
+            height: 750px;
+        }
+        form{
+            text-align: center;
+            padding: 40px 0 0 300px;
+        }
+        form h3{
+            font-size: 20px;
+            font-weight: 700;
+            color: #12151B;
+        }
+        .input1 input,.input2 input{
+            width: 330px;
+            height: 40px;
+        }
+        .input1{
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+            justify-content: center;
+            align-items: center;
+        }
+        .input2{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            justify-content: center;
+            align-items: center;
+        }
+        .remember{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .rem{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            
+        }
+        .line{
+            text-decoration: none;
+        }
+        .ipt{
+            padding-left: 10px;
+            font-size: 15px;
+            font-weight: 400;
+            color: #12151B;
+        }
+        .log{
+             width: 330px;
+            height: 40px;
+            color: white;
+            background-color:#1772eb;
+            font-size: 20px;
+            font-weight: 700;
+            border: none;
+        }
+        .lastp{
+            text-align: center;
+        }
+        .lastp a{
+            color: #12151B;
+        }
+        .lastimg{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+        .lastimg img{
+            width: 150px;
+            height: 50px;
+        }
+        
+    </style>
+</head>
+<body>
+    <form action="">
+        <img src="../Images/free.svg" alt="">
+        <h3>welcome back</h3>
+        <div class="input1">
+          <input class="ipt" type="email" placeholder="continue with google" id="">
+           <br>
+          <input class="ipt" type="email" placeholder="continue with facebook" id="">
+        </div>
+        <P>OR</P>
+        <div class="input2">
+           <input class="ipt" type="email" placeholder="email or username" id="">
+           <br>
+           <input class="ipt" type="password" placeholder="password" id="">
+        </div>
+        <div class="rem">
+            <div class="remember">
+                <input type="checkbox">
+                 <p>remember me</p>
+            </div>
+            <a class="line" href="#">forget password</a>
+        </div>
+        <button class="log">login</button>
+        <p class="lastp">This site is protected by reCAPTCHA and the Google <br> <a href="#">Privacy Policy</a>and <a href="#"> Terms of Service</a> apply</p>
+        <hr>
+        <p>Don't have an account? <a class="line" href="#">sign up</a></p>
+        <div class="lastimg">
+            <img src="../Images/apple-app-store-badge.webp" alt="">
+            <img src="../Images/google-play-store-badge.webp" alt="">
+        </div>
+    </form>
+    <img class="bird" src="../Images/bird.webp" alt="">
+</body>
+</html>

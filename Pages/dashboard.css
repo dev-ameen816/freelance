@@ -1,0 +1,255 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+nav{
+    background-color: #12151b;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+.header-container {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.divnav1{
+    display: flex;
+    justify-content: center;
+    align-items: bottom;
+    gap: 35px;
+}
+.divnav2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding-right: 100px;
+}
+svg{
+    fill: white;
+}
+.button1{
+    background-color: #e60278;
+    color: white;
+    width: 120px;
+    height: 35px;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.logoImage {
+    width: 150px;
+}
+.firstimage{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    text-transform: capitalize;
+}
+
+.rightNavContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+.secondnav{
+    display: flex;
+    gap: 40px;
+    width: 80%;
+    /* margin: auto; */
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    padding-left: 120px;
+    /* background-color: #232a35; */
+}
+.nav2{
+  background-color: #232a35; 
+  height: 50px; 
+}
+.secondnav a{
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    color: #ffffff;
+}
+.profileimg img{
+ width: 40px;
+ height: 40px;
+ border-radius: 5px;
+}
+.profileimg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.leftmain{
+    padding-top: 20px;
+}
+.leftmain1{
+background-color: #eaf2fd;
+width: 800px;
+border-radius: 10px;
+padding: 20px 0 40px 0;
+}
+.leftmain1a{
+    display: flex;
+    gap: 15px;
+    padding-left: 20px;
+}
+.leftmain1b,.leftmain1c,.leftmain1d{
+    display: flex;
+    gap: 20px;
+    padding: 20px 0 0 100px;
+    
+}
+.leftmain1b, svg{
+fill: #12151b;
+}
+.leftmain1b button{
+    width: 150px;
+    height: 40px;
+    font-size: 15px;
+    font-weight: 700;
+    margin-left: 50px;
+}
+.leftmain1c button{
+    width: 150px;
+    height: 40px;
+    font-size: 15px;
+    font-weight: 700;
+    margin-left: 50px;
+}
+.leftmain1d button{
+    font-size: 15px;
+    font-weight: 700;
+    border: none;
+    color: #e60278;
+    background-color: transparent;
+    margin-left: 90px;
+}
+.leftmain2a1 img{
+    width: 15px;
+    height: 15px;
+}
+.leftmain2a1 a{
+    text-decoration: none;
+    color: black;
+}
+.leftmain2a1{
+    display: flex;
+    gap: 5px;
+}
+.leftmain2a{
+    display: flex;
+    gap: 10px;
+    padding: 0 20px;
+}
+.leftmain2aimg{
+    height: 50px;
+    width: 50px;
+    border-radius: 5px;
+}
+.leftmain2{
+background-color: #ffffff;
+width: 800px;
+border-radius: 10px;
+border: 1px ridge;
+padding: 20px 0 40px 0;
+}
+.leftmain2b{
+    padding: 5px 20px;
+}
+.leftmain2c{
+    padding: 5px 20px;
+}
+.leftmain2d{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    padding: 5px 20px;
+}
+.leftmain2 hr{
+    width: 90%;
+}
+.leftmain2eimg{
+    width: 50px;
+    height: 50px;
+}
+.leftmain2e{
+    display: flex;
+    gap: 10px;
+    padding: 10px 20px;
+}
+.leftmain3{
+background-color: #ffffff;
+width: 800px;
+border-radius: 10px;
+border: 1px ridge;
+padding: 20px 0 40px 0;
+}
+.leftmain3a1 a{
+    text-decoration: none;
+    color: black;
+}
+.leftmain3a2{
+    display: flex;
+    gap: 5px;
+}
+.leftmain3a{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+     padding: 10px 20px;
+}
+.leftmain3aimg{
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+    border: ridge 1px;
+}
+.leftmain3b span{
+    color: blue;
+}
+.leftmain3b{
+    padding: 10px 20px;
+}
+.leftmain3c{
+    padding: 10px 20px;
+}
+.leftmain3d img{
+    width: 250px;
+    height: 250px;
+}
+.leftmain3d{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+     padding: 3px 20px;
+}
+.leftmain3f{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    padding: 5px 20px;
+}
+.leftmain3e{
+    display: flex;
+    gap: 10px;
+    padding: 10px 20px;
+}
+.leftmain3eimg{
+    width: 50px;
+    height: 50px;
+}
